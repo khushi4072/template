@@ -10,7 +10,7 @@ useHead({
 const form = ref({
   name: '',
   email: '',
-  age: '',
+  profile: '',
   website: '',
 })
 const cv = ref<File | null>(null)
@@ -33,13 +33,13 @@ const submit = async () => {
     const body = new FormData()
     body.append('name', form.value.name)
     body.append('email', form.value.email)
-    body.append('age', form.value.age)
+    body.append('profile', form.value.profile)
     body.append('website', form.value.website)
     if (cv.value) body.append('cv', cv.value)
 
     await $fetch('/api/career', { method: 'POST', body })
     state.value = 'success'
-    form.value = { name: '', email: '', age: '', website: '' }
+    form.value = { name: '', email: '', profile: '', website: '' }
     cv.value = null
     if (cvInput.value) cvInput.value.value = ''
   } catch (error: any) {
@@ -97,8 +97,8 @@ const submit = async () => {
               <input v-model.trim="form.email" type="email" required maxlength="120" autocomplete="email" placeholder="you@example.com" />
             </label>
             <label>
-              Age *
-              <input v-model="form.age" type="number" required min="18" max="70" inputmode="numeric" placeholder="Your age" />
+              Profile You Are Looking For *
+              <input v-model.trim="form.profile" type="text" required maxlength="120" placeholder="e.g. Sales Executive" />
             </label>
           </div>
 

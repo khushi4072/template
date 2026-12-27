@@ -3,7 +3,7 @@ import nodemailer from 'nodemailer'
 interface CareerApplication {
   name: string
   email: string
-  age: string
+  profile: string
   website?: string
 }
 
@@ -30,14 +30,13 @@ export default defineEventHandler(async (event) => {
   const application = {
     name: clip(fields.name, 80),
     email: clip(fields.email, 120),
-    age: clip(fields.age, 3),
+    profile: clip(fields.profile, 120),
   }
   const cv = (parts || []).find(part => part.name === 'cv' && part.filename)
 
   const validEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(application.email)
-  const age = Number(application.age)
-  if (!application.name || !validEmail || !Number.isInteger(age) || age < 18 || age > 70) {
-    throw createError({ statusCode: 400, statusMessage: 'Please enter your name, a valid email, and an age between 18 and 70.' })
+  if (!application.name || !validEmail || !application.profile) {
+    throw createError({ statusCode: 400, statusMessage: 'Please enter your name, a valid email, and the profile you are looking for.' })
   }
   if (!cv?.data?.length || !cv.filename) {
     throw createError({ statusCode: 400, statusMessage: 'Please attach your CV.' })

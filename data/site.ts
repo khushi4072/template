@@ -37,6 +37,7 @@ export const moreNavLinks = [
   { label: 'Gallery', href: '/gallery' },
   { label: 'Achievers', href: '/achievers' },
   { label: 'Blacklisted', href: '/blacklisted' },
+  { label: 'Career', href: '/career' },
 ]
 
 // Banner text follows OSR Realtech: pill label → heading (2nd line italic) → bordered subtext → 2 buttons
