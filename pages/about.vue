@@ -290,38 +290,6 @@ const gallery = [
   { src: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80', alt: 'Farmhouse interior', k: '-25px', ratio: '4 / 5', offset: '20px' },
 ]
 
-/* ---------- Department heads (images live in /public) ---------- */
-const deptHeads = [
-  {
-    img: '/img1.jpeg',
-    name: 'Mr. Pankaj Yadav',
-    dept: 'Sales Department',
-    role: 'Sales Director',
-    text: 'With over 10 years of experience in real estate sales, Mr. Pankaj Yadav leads our sales vision, focusing on client acquisition, project positioning and building long-term buyer confidence.',
-  },
-  {
-    img: '/img2.jpeg',
-    name: 'Ms. Amarjeet Kaur Virdi',
-    dept: 'Human Resources Department',
-    role: 'Head of HR',
-    text: 'Leading our HR operations, Ms. Amarjeet Kaur Virdi focuses on talent acquisition, employee engagement, workforce management and building a positive organisational culture.',
-  },
-  {
-    img: '/img4.jpeg',
-    name: 'Mr. Amit Lasiyal',
-    dept: 'Accounts & Finance Department',
-    role: 'Head of Accounts & Finance',
-    text: 'Overseeing our financial operations, Mr. Amit Lasiyal focuses on financial management, accounting accuracy, expense coordination and maintaining transparency in financial processes.',
-  },
-  {
-    img: '/img3.jpeg',
-    name: 'Ms. Lakshita Bisht',
-    dept: 'Relationship Management Department',
-    role: 'Head of Relationship Management',
-    text: 'Leading our relationship management function, Ms. Lakshita Bisht focuses on client relationships, customer coordination, query resolution and delivering a professional customer experience.',
-  },
-]
-
 /* ---------- Presence: destinations (panels) + India map ---------- */
 const view = ref<'panels' | 'map'>('panels')
 const activePanel = ref<string>('noida')
@@ -696,7 +664,7 @@ const focusLoc = (key: string) => {
     </section>
 
     <!-- ========== DIRECTORS (Leadership) ========== -->
-    <section class="section directors-pro">
+    <section v-show="false" class="section directors-pro">
       <div class="container">
         <div class="section-title-center" v-reveal>
           <span class="classy-kicker">LEADERSHIP</span>
@@ -736,55 +704,6 @@ const focusLoc = (key: string) => {
 
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ========== DEPARTMENT HEADS ========== -->
-    <section class="section dept-section">
-      <div class="container">
-        <div class="section-title-center" v-reveal>
-          <span class="classy-kicker">OUR TEAM</span>
-          <h2 class="classy-h2" v-text-reveal>
-            <span class="reveal-text">Meet Our Department Heads</span>
-          </h2>
-          <div class="title-rule" v-in-view></div>
-          <p class="section-sub">
-            The People Behind Our Progress. At VD VANCHERS, our strength lies in our people. Our experienced department heads lead their respective teams with professionalism, dedication and a commitment to organisational excellence.
-          </p>
-        </div>
-
-        <div class="dept-grid">
-          <article
-            v-for="(h, idx) in deptHeads"
-            :key="h.name"
-            class="dept-card"
-            v-reveal="{ delay: idx * 120 }"
-            v-in-view
-            tabindex="0"
-          >
-            <div class="dept-photo">
-              <img :src="h.img" :alt="h.name" loading="lazy" />
-              <span class="corner tl"></span>
-              <span class="corner br"></span>
-            </div>
-            <div class="dept-info">
-              <span class="dept-no">0{{ idx + 1 }}</span>
-              <span class="dept-dept">{{ h.dept }}</span>
-              <h3 class="dept-person">{{ h.name }}</h3>
-              <span class="dept-role">{{ h.role }}</span>
-              <p class="dept-text">{{ h.text }}</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="dept-closing" v-reveal="{ delay: 200 }">
-          <span class="sign-line"></span>
-          <div>
-            <h3>One Vision. Three Pillars. One Growing Organisation.</h3>
-            <p>Together, our department heads ensure smooth operations, strong professional relationships and continuous organisational growth at VD VANCHERS.</p>
-          </div>
-          <span class="sign-line"></span>
         </div>
       </div>
     </section>

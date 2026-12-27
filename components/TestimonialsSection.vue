@@ -57,24 +57,24 @@ const testimonials = [
     quote: 'The entire enquiry experience was quite convenient. The team was responsive, shared the necessary information and helped me understand the next steps.',
   },
   {
-    name: 'Simran Kaur',
-    role: 'Property Buyer',
-    quote: 'I was looking for a property that offered a balance of peaceful surroundings and accessibility. The project options gave me a good starting point for my search.',
+    name: 'राजेश कुमार',
+    role: 'फार्महाउस खरीददार',
+    quote: 'VD Vanchers की टीम ने मुझे सही जगह और प्रोजेक्ट समझने में बहुत मदद की। पूरा अनुभव पेशेवर और भरोसेमंद रहा।',
   },
   {
-    name: 'Deepak Agarwal',
-    role: 'Real Estate Investor',
-    quote: 'I appreciated the time the team took to explain the project planning, available options and documentation process. Clear communication makes a big difference.',
+    name: 'पूजा शर्मा',
+    role: 'रेज़िडेंशियल प्लॉट खरीददार',
+    quote: 'साइट विज़िट बहुत अच्छी तरह आयोजित थी और टीम ने हर सवाल का स्पष्ट जवाब दिया। मुझे निर्णय लेने में काफी आसानी हुई।',
   },
   {
-    name: 'Nisha Sethi',
-    role: 'Farmhouse Investor',
-    quote: 'The farmhouse concept is interesting, especially for people looking for more open space and a relaxed lifestyle. The team helped me explore the available options.',
+    name: 'संदीप सिंह',
+    role: 'रियल एस्टेट निवेशक',
+    quote: 'मुझे प्रोजेक्ट की लोकेशन, कनेक्टिविटी और भविष्य की संभावनाओं की जानकारी अच्छी लगी। टीम का व्यवहार बहुत सहयोगपूर्ण रहा।',
   },
   {
-    name: 'Varun Khanna',
-    role: 'Property Buyer',
-    quote: 'From the first conversation to the site visit, the experience was organised and informative. I liked that my questions were addressed without unnecessary pressure.',
+    name: 'अनीता गुप्ता',
+    role: 'प्रॉपर्टी खरीददार',
+    quote: 'शुरुआत से लेकर साइट विज़िट तक पूरी प्रक्रिया बहुत व्यवस्थित रही। टीम ने बिना किसी दबाव के सभी जानकारी आसानी से समझाई।',
   },
 ]
 

@@ -21,6 +21,7 @@ export const contact = {
     { name: 'Instagram', href: 'https://www.instagram.com/vd_vanchers?vrfl=M2J4eGVoY3J3MDVz', icon: 'instagram' },
     { name: 'Facebook', href: 'https://www.facebook.com/share/19fPGBuUbD/', icon: 'facebook' },
     { name: 'LinkedIn', href: 'https://www.linkedin.com/company/vdvancher/', icon: 'linkedin' },
+    { name: 'YouTube', href: 'https://www.youtube.com/@vdvanchers', icon: 'youtube' },
   ] as { name: string; href: string; icon: 'facebook' | 'instagram' | 'youtube' | 'linkedin' }[],
 }
 
@@ -341,6 +342,7 @@ export const footer = {
     { label: 'Our Achievers', href: '/achievers' },
     { label: 'Blacklisted Notice', href: '/blacklisted' },
     { label: 'Testimonials', href: '/#testimonials' },
+    { label: 'Career', href: '/career' },
   ],
   findUs: [
     { label: 'Contact Us', href: '/contact' },

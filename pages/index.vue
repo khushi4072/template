@@ -4,7 +4,7 @@
     <WhoWeAre />
     <StatsCounter />
     <ProjectsSection />
-    <DirectorsSection />
+    <!-- <DirectorsSection /> -->
     <AchieversSection />
     <TestimonialsSection />
     <WhatWeOffer />
