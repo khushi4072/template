@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">UrbanNest Properties</title>
+  <rect width="120" height="120" rx="24" fill="#173c33"/>
+  <path d="M25 54 60 24l35 30v38H25V54Z" fill="#efcfa9"/>
+  <path d="M45 92V65h30v27" fill="#24584b"/>
+  <path d="M35 55 60 34l25 21" fill="none" stroke="#173c33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

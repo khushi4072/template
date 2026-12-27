@@ -1,17 +1,17 @@
-/* Original navy-and-gold brand palette. */
+/* Generic green-and-sand template palette. */
 :root {
-  --navy-900: #0f1c2e;
-  --navy-800: #15263d;
-  --navy-700: #203954;
-  --accent-blue: #2f5f8f;
-  --gold: #c5a36a;
-  --gold-light: #e2cda7;
-  --mint: #eef2f0;
-  --mint-2: #e2e9e5;
-  --card: #f9f8f5;
-  --line: #e7e5df;
-  --ink: #1b2735;
-  --muted: #687583;
+  --navy-900: #173c33;
+  --navy-800: #24584b;
+  --navy-700: #3f7164;
+  --accent-blue: #a85f3a;
+  --gold: #d79b67;
+  --gold-light: #efcfa9;
+  --mint: #edf3ef;
+  --mint-2: #dde9e2;
+  --card: #fbf7f1;
+  --line: #deddd5;
+  --ink: #24332f;
+  --muted: #66756f;
   --white: #ffffff;
   --serif: 'Playfair Display', Georgia, serif;
   --sans: 'Inter', system-ui, -apple-system, sans-serif;

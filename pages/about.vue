@@ -3,8 +3,8 @@ import { directors } from '~/data/site'
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 
 useHead({
-  title: 'About Us | VD Vanchers — Premium Farmhouse Living',
-  meta: [{ name: 'description', content: 'Discover VD Vanchers: 15+ years of crafting premium farmhouse communities and land investments across Noida, Vrindavan, and Dehradun.' }],
+  title: 'About Us | UrbanNest Properties — Premium Farmhouse Living',
+  meta: [{ name: 'description', content: 'Discover UrbanNest Properties: 15+ years of crafting premium farmhouse communities and land investments across Greenfield City, Lakeview Town, and Hillcrest.' }],
   link: [
     { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
     { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
@@ -270,7 +270,7 @@ onUnmounted(() => {
 
 /* ---------- Marquee content ---------- */
 const marqueeItems = [
-  'Noida', 'Vrindavan', 'Dehradun',
+  'Greenfield City', 'Lakeview Town', 'Hillcrest',
   'Farmhouse Communities', 'Land Investments', 'Legal Transparency',
 ]
 
@@ -327,37 +327,37 @@ const PILL_H = 38
 // img: replace with real photos of each location
 const locations = [
   {
-    key: 'delhi', name: 'Delhi', note: 'National capital region',
-    blurb: 'A central point in the NCR, connected to the region’s growing residential corridors.',
+    key: 'delhi', name: 'Capital City', note: 'National capital region',
+    blurb: 'A central point in the Metro Region, connected to the region’s growing residential corridors.',
     img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80',
     lon: 77.209, lat: 28.614, side: 'left', lx: -40, ly: 14,
   },
   {
-    key: 'gurugram', name: 'Gurugram', note: 'Delhi NCR',
-    blurb: 'A major NCR destination with established business districts and residential communities.',
+    key: 'gurugram', name: 'Tech City', note: 'Metro Region',
+    blurb: 'A major Metro Region destination with established business districts and residential communities.',
     img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80',
     lon: 77.027, lat: 28.459, side: 'left', lx: -40, ly: 60,
   },
   {
-    key: 'faridabad', name: 'Faridabad', note: 'Delhi NCR',
-    blurb: 'A well-connected NCR city with established neighbourhoods and access to Delhi.',
+    key: 'faridabad', name: 'Garden City', note: 'Metro Region',
+    blurb: 'A well-connected Metro Region city with established neighbourhoods and access to Capital City.',
     img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80',
     lon: 77.318, lat: 28.409, side: 'left', lx: -40, ly: 202,
   },
   {
-    key: 'noida', name: 'Noida', note: 'Delhi NCR growth corridor',
+    key: 'noida', name: 'Greenfield City', note: 'Metro Region growth corridor',
     blurb: 'A growth corridor where land holds its value, minutes from the city.',
     img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1000&q=80',
     lon: 77.39, lat: 28.54, side: 'left', lx: -40, ly: 106,
   },
   {
-    key: 'vrindavan', name: 'Vrindavan', note: 'Spiritual corridor',
+    key: 'vrindavan', name: 'Lakeview Town', note: 'Spiritual corridor',
     blurb: 'Temple lanes and a calmer pace, close to the spiritual heart of the region.',
     img: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80',
     lon: 77.7, lat: 27.58, side: 'right', lx: 250, ly: 154,
   },
   {
-    key: 'dehradun', name: 'Dehradun', note: 'Serene foothills',
+    key: 'dehradun', name: 'Hillcrest', note: 'Serene foothills',
     blurb: 'Quiet foothills where daily life slows down and the air turns clean.',
     img: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80',
     lon: 78.03, lat: 30.32, side: 'right', lx: 250, ly: 56,
@@ -403,7 +403,7 @@ const focusLoc = (key: string) => {
     <section class="classy-hero" v-parallax>
       <div class="bg-grid"></div>
       <div class="hero-glow"></div>
-      <span class="hero-watermark" aria-hidden="true">VD</span>
+      <span class="hero-watermark" aria-hidden="true">UN</span>
 
       <div class="container hero-wrapper">
         <div class="hero-content">
@@ -421,7 +421,7 @@ const focusLoc = (key: string) => {
 
           <p class="hero-desc" v-text-reveal>
             <span class="reveal-text">
-              From the growth corridors of Noida to the spiritual landscape of Vrindavan, we guide buyers toward land and homes that appreciate in value.
+              From the growth corridors of Greenfield City to the spiritual landscape of Lakeview Town, we guide buyers toward land and homes that appreciate in value.
             </span>
           </p>
 
@@ -467,10 +467,10 @@ const focusLoc = (key: string) => {
                 <path id="vd-seal-path" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
               </defs>
               <text class="seal-text" textLength="272" lengthAdjust="spacing">
-                <textPath href="#vd-seal-path">VD VANCHERS — PREMIUM FARMHOUSE LIVING — </textPath>
+                <textPath href="#vd-seal-path">URBANNEST PROPERTIES — PREMIUM FARMHOUSE LIVING — </textPath>
               </text>
             </svg>
-            <span class="seal-mark">VD</span>
+            <span class="seal-mark">UN</span>
           </div>
 
           <!-- Floating Badge -->
@@ -531,7 +531,7 @@ const focusLoc = (key: string) => {
             <span class="reveal-text gold-text">we are already there.</span>
           </h2>
           <p class="presence-desc">
-            From Noida's growth corridor to Vrindavan's temple lanes and the Dehradun foothills, VD Vanchers communities sit where land holds its value and daily life slows down.
+            From Greenfield City's growth corridor to Lakeview Town's temple lanes and the Hillcrest foothills, UrbanNest Properties communities sit where land holds its value and daily life slows down.
           </p>
 
           <ul class="loc-list">
@@ -551,7 +551,7 @@ const focusLoc = (key: string) => {
                   <strong>{{ m.name }}</strong>
                   <em>{{ m.note }}</em>
                 </span>
-                <span class="loc-tag">VD Vanchers</span>
+                <span class="loc-tag">UrbanNest Properties</span>
               </button>
             </li>
           </ul>
@@ -588,7 +588,7 @@ const focusLoc = (key: string) => {
                   <div class="dest-body">
                     <span class="dest-note">{{ m.note }}</span>
                     <p class="dest-blurb">{{ m.blurb }}</p>
-                    <span class="dest-tag">VD Vanchers</span>
+                    <span class="dest-tag">UrbanNest Properties</span>
                   </div>
                 </article>
               </div>
@@ -597,7 +597,7 @@ const focusLoc = (key: string) => {
               <div v-else key="map" class="map-frame" v-in-view>
                 <div class="radar" aria-hidden="true"></div>
 
-                <svg viewBox="-50 0 500 420" class="india-svg" role="img" aria-label="Map of India showing VD Vanchers locations">
+                <svg viewBox="-50 0 500 420" class="india-svg" role="img" aria-label="Map of India showing UrbanNest Properties locations">
                   <defs>
                     <pattern id="vd-dots" width="7" height="7" patternUnits="userSpaceOnUse">
                       <circle cx="3.5" cy="3.5" r="0.9" fill="#c5a36a" />
@@ -653,7 +653,7 @@ const focusLoc = (key: string) => {
                 </svg>
 
                 <div class="map-legend">
-                  <span class="legend-dot"></span> VD Vanchers location
+                  <span class="legend-dot"></span> UrbanNest Properties location
                 </div>
               </div>
 
@@ -710,7 +710,7 @@ const focusLoc = (key: string) => {
 
     <!-- ========== PHILOSOPHY ========== -->
     <section class="section rich-story" v-parallax>
-      <span class="story-mark" aria-hidden="true">VD</span>
+      <span class="story-mark" aria-hidden="true">UN</span>
 
       <div class="container">
         <div class="rich-story-grid">
@@ -725,7 +725,7 @@ const focusLoc = (key: string) => {
           </div>
           <div class="rich-right" v-reveal="{ delay: 200 }">
             <p class="rich-desc">
-              VD Vanchers was founded on a singular belief: a property investment should deliver both emotional belonging and financial confidence.
+              UrbanNest Properties was founded on a singular belief: a property investment should deliver both emotional belonging and financial confidence.
             </p>
             <p class="rich-desc">
               Every project is shaped by location intelligence, legal transparency, and design-first thinking.
@@ -786,7 +786,7 @@ const focusLoc = (key: string) => {
         </blockquote>
         <div class="quote-sign" v-reveal="{ delay: 500 }">
           <span class="sign-line"></span>
-          <span class="sign-text">The VD Vanchers promise</span>
+          <span class="sign-text">The UrbanNest Properties promise</span>
           <span class="sign-line"></span>
         </div>
       </div>
@@ -840,7 +840,7 @@ const focusLoc = (key: string) => {
         <h2 class="classy-h2 light-title" v-text-reveal>
           <span class="reveal-text">Ready to find your sanctuary?</span>
         </h2>
-        <p class="cta-desc">Speak with a VD Vanchers advisor. No pressure. Just clarity.</p>
+        <p class="cta-desc">Speak with a UrbanNest Properties advisor. No pressure. Just clarity.</p>
         <NuxtLink to="/contact" class="btn-gold" v-magnetic>Book a Private Consultation</NuxtLink>
       </div>
     </section>

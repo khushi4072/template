@@ -56,7 +56,7 @@ export default defineEventHandler(async (event) => {
       .map(([k, v]) => `<tr><td style="padding:6px 12px;font-weight:600">${k}</td><td style="padding:6px 12px">${esc(v) || '—'}</td></tr>`)
       .join('')
     tasks.push(transporter.sendMail({
-      from: `"VD Vanchers Website" <${cfg.smtpUser}>`,
+      from: `"UrbanNest Properties Website" <${cfg.smtpUser}>`,
       to: cfg.leadEmailTo,
       replyTo: lead.email || undefined,
       subject: `New consultation request — ${lead.name}`,

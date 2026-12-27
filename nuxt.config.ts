@@ -5,10 +5,10 @@ export default defineNuxtConfig({
   app: {
     head: {
       htmlAttrs: { lang: 'en' },
-      title: 'VD Vanchers | Luxury Farmhouses & Plots in Noida',
+      title: 'UrbanNest Properties | Luxury Farmhouses & Plots in Greenfield City',
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { name: 'description', content: 'VD Vanchers — luxury farmhouses, farm plots and residential plots in Noida, Yamuna Expressway, Vrindavan and Dehradun.' },
+        { name: 'description', content: 'UrbanNest Properties — luxury farmhouses, farm plots and residential plots in Greenfield City, Central Corridor, Lakeview Town and Hillcrest.' },
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },

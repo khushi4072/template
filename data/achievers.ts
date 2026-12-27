@@ -1,14 +1,16 @@
 import achieversData from './achievers.json'
 
-// Use the original local photos supplied in public/images/gallery to avoid
-// broken third-party image URLs and ensure images work in production/offline.
-const localPhotoOrder = ['01', '29', '30', '19', '22', '23', '28', '32', '33', '03', '06', '15']
+const dummyPhotos = [
+  'photo-1500648767791-00dcc994a43e',
+  'photo-1494790108377-be9c29b29330',
+  'photo-1507003211169-0a1dd7228f2d',
+  'photo-1534528741775-53994a69daeb',
+]
 
-// Original photo files displayed in the OUR ACHIEVERS gallery on vanchers.com.
 export const achievers = achieversData.map((item, index) => ({
     ...item,
     id: `achievement-${index + 1}`,
-    src: `/images/gallery/gallery-${localPhotoOrder[index] ?? '01'}.jpg`,
-    alt: item.name || `VD Vanchers achiever gallery photograph ${index + 1}`,
+    src: `https://images.unsplash.com/${dummyPhotos[index % dummyPhotos.length]}?auto=format&fit=crop&w=900&q=80`,
+    alt: item.name || `UrbanNest Properties achiever gallery photograph ${index + 1}`,
     number: String(index + 1).padStart(2, '0'),
 }))

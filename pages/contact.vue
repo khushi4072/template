@@ -3,8 +3,8 @@ import { ref, onUnmounted } from 'vue'
 import { contact } from '~/data/site'
 
 useHead({
-  title: 'Contact Us | VD Vanchers — Premium Farmhouse Living',
-  meta: [{ name: 'description', content: 'Connect with VD Vanchers for private consultations, property inquiries, and secure registrations.' }],
+  title: 'Contact Us | UrbanNest Properties — Premium Farmhouse Living',
+  meta: [{ name: 'description', content: 'Connect with UrbanNest Properties for private consultations, property inquiries, and secure registrations.' }],
   link: [
     { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
     { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
@@ -20,10 +20,10 @@ const activeTab = ref<'office' | 'banking'>('office')
 
 /* ---------- Banking details (with copy buttons) ---------- */
 const bankRows = [
-  { key: 'name', label: 'Account Name', value: 'Sakman Infra Pvt Ltd', mono: false },
-  { key: 'acc', label: 'Account No', value: '50200083329282', mono: true },
-  { key: 'ifsc', label: 'IFSC Code', value: 'HDFC0001603', mono: true },
-  { key: 'bank', label: 'Bank Name', value: 'HDFC Bank', mono: false },
+  { key: 'name', label: 'Account Name', value: 'Demo Realty Pvt Ltd', mono: false },
+  { key: 'acc', label: 'Account No', value: '1234567890', mono: true },
+  { key: 'ifsc', label: 'IFSC Code', value: 'DEMO0001234', mono: true },
+  { key: 'bank', label: 'Bank Name', value: 'Demo Bank', mono: false },
 ]
 
 const copiedKey = ref<string | null>(null)
@@ -162,7 +162,7 @@ const vMagnetic = {
     <section class="contact-hero-section">
       <div class="bg-grid"></div>
       <div class="hero-glow"></div>
-      <span class="hero-watermark" aria-hidden="true">VD</span>
+      <span class="hero-watermark" aria-hidden="true">UN</span>
 
       <div class="container contact-split-grid">
 
@@ -209,8 +209,8 @@ const vMagnetic = {
                 <div v-if="activeTab === 'office'" key="office" class="tab-pane">
                   <span class="pane-subtitle">Corporate Office</span>
                   <p class="pane-text">
-                    A-33, 5th Floor, Sector-136,<br />
-                    Noida - 201304
+                    123 Demo Road, Sample City,<br />
+                    Sample City - 000000
                   </p>
                   <a :href="`tel:${contact.phoneHref}`" class="call-line">
                     <span class="call-icon">
@@ -227,7 +227,7 @@ const vMagnetic = {
 
                 <!-- Banking -->
                 <div v-else key="banking" class="tab-pane">
-                  <span class="pane-subtitle">Sakman Infra Pvt Ltd</span>
+                  <span class="pane-subtitle">Demo Realty Pvt Ltd</span>
                   <ul class="clean-bank-list">
                     <li v-for="row in bankRows" :key="row.key">
                       <span class="bank-label">{{ row.label }}</span>
@@ -335,7 +335,7 @@ const vMagnetic = {
         <div class="avatar-container">
           <div class="pulse-wave"></div>
           <div class="pulse-wave delay"></div>
-          <span class="avatar-mark">VD</span>
+          <span class="avatar-mark">UN</span>
           <span class="avatar-badge">
             <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z" />

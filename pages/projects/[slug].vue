@@ -13,13 +13,13 @@ if (!project) {
 }
 
 useHead({
-  title: `${project.name} | VD Vanchers`,
+  title: `${project.name} | UrbanNest Properties`,
   meta: [{ name: 'description', content: project.shortSummary }],
 })
 
-const PHONE = '+919289245099'
-const PHONE_LABEL = '+91-9289245099'
-const EMAIL = 'info@vanchers.com'
+const PHONE = '+919876543210'
+const PHONE_LABEL = '+91-9876543210'
+const EMAIL = 'info@urbannest.example'
 
 const others = projectsData.filter((p) => p.slug !== project.slug).slice(0, 3)
 

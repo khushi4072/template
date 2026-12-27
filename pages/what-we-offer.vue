@@ -2,10 +2,10 @@
 import { offer, stats } from '~/data/site'
 
 useHead({
-  title: 'What We Offer | VD Vanchers',
+  title: 'What We Offer | UrbanNest Properties',
   meta: [{
     name: 'description',
-    content: 'Explore premium farmhouse communities, residential plots, thoughtfully planned amenities, and personal guidance from VD Vanchers.',
+    content: 'Explore premium farmhouse communities, residential plots, thoughtfully planned amenities, and personal guidance from UrbanNest Properties.',
   }],
 })
 
@@ -16,22 +16,22 @@ const experiences = [
     number: '01',
     title: 'Farmhouse communities',
     text: 'Space to slow down, breathe, and make a home of your own—within thoughtfully planned communities in sought-after locations.',
-    image: '/images/IMG_0112-scaled.jpg',
-    alt: 'Open landscape at a VD Vanchers farmhouse community',
+    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80',
+    alt: 'Open landscape at a UrbanNest Properties farmhouse community',
   },
   {
     number: '02',
     title: 'Residential plots',
     text: 'A considered starting point for your future home, with project options near developing infrastructure and key corridors.',
-    image: '/images/IMG_9996-scaled.jpg',
-    alt: 'Residential development by VD Vanchers',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80',
+    alt: 'Residential development by UrbanNest Properties',
   },
   {
     number: '03',
     title: 'A more personal approach',
     text: 'Get clear answers, explore the location, and understand the next steps with support from our property team.',
-    image: '/images/IMG_9984-scaled-e1754563184490.jpg',
-    alt: 'VD Vanchers property advisor assisting a client',
+    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=900&q=80',
+    alt: 'UrbanNest Properties property advisor assisting a client',
   },
 ]
 
@@ -55,7 +55,7 @@ const values = [
           <NuxtLink to="/projects" class="button button-gold">Explore our projects <span aria-hidden="true">↗</span></NuxtLink>
           <a href="#experience" class="text-link">Discover what we offer <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-foot"><span>VD VANCHERS</span><span>NOIDA · VRINDAVAN · DEHRADUN</span></div>
+        <div class="hero-foot"><span>URBANNEST PROPERTIES</span><span>NOIDA · VRINDAVAN · DEHRADUN</span></div>
       </div>
       <div class="hero-index" aria-hidden="true">01 <span>/</span> 03</div>
     </section>
@@ -124,7 +124,7 @@ const values = [
       <div class="container">
         <div class="section-heading values-heading">
           <div>
-            <p class="eyebrow dark"><span /> The VD Vanchers difference</p>
+            <p class="eyebrow dark"><span /> The UrbanNest Properties difference</p>
             <h2>Thoughtful from<br /><em>the very beginning.</em></h2>
           </div>
           <p>A property decision deserves clarity and care. We stay close to the details so you can focus on what matters to you.</p>
@@ -189,7 +189,7 @@ const values = [
 /* ---------- HERO ---------- */
 .offer-hero { position: relative; min-height: clamp(580px, 82svh, 810px); display: flex; align-items: flex-end; overflow: hidden; background: var(--deep); color: white; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { background: url('/images/IMG_0112-scaled.jpg') center 54% / cover no-repeat; transform: scale(1.015); }
+.hero-image { background: url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80') center 54% / cover no-repeat; transform: scale(1.015); }
 .hero-shade { background: linear-gradient(90deg, rgba(10,18,29,.83) 0%, rgba(10,18,29,.53) 52%, rgba(10,18,29,.1) 100%), linear-gradient(0deg, rgba(10,18,29,.55), transparent 35%); }
 .hero-content { position: relative; z-index: 1; width: 100%; padding-top: clamp(72px, 9vw, 110px); padding-bottom: clamp(28px, 4vw, 48px); }
 .eyebrow { display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,.82); font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
@@ -286,7 +286,7 @@ const values = [
 .faq-answer.visible p { padding: 0 35px 22px 0; }
 
 /* ---------- CTA ---------- */
-.closing-cta { padding: clamp(60px, 8vw, 92px) 0; background: linear-gradient(90deg, rgba(10,18,29,.92), rgba(10,18,29,.68)), url('/images/IMG_9996-scaled.jpg') center 48% / cover; color: white; }
+.closing-cta { padding: clamp(60px, 8vw, 92px) 0; background: linear-gradient(90deg, rgba(10,18,29,.92), rgba(10,18,29,.68)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80') center 48% / cover; color: white; }
 .cta-inner { display: flex; flex-direction: column; align-items: flex-start; }
 .closing-cta h2 { margin-top: 23px; font-size: clamp(36px, 6vw, 76px); }
 .closing-cta .button { margin-top: 30px; }

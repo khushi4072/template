@@ -1,11 +1,11 @@
 <script setup lang="ts">
 const route = useRoute()
-const message = encodeURIComponent('Hello VD Vanchers, I would like to know more about your projects.')
-const href = `https://wa.me/919289245099?text=${message}`
+const message = encodeURIComponent('Hello UrbanNest Properties, I would like to know more about your projects.')
+const href = `https://wa.me/919876543210?text=${message}`
 </script>
 
 <template>
-  <a class="whatsapp" :class="{ 'on-contact': route.path === '/contact' }" :href="href" target="_blank" rel="noopener noreferrer" aria-label="Chat with VD Vanchers on WhatsApp">
+  <a class="whatsapp" :class="{ 'on-contact': route.path === '/contact' }" :href="href" target="_blank" rel="noopener noreferrer" aria-label="Chat with UrbanNest Properties on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true">
       <path fill="currentColor" d="M16 .8A15 15 0 0 0 3.1 23.5L1 31l7.7-2A15.1 15.1 0 1 0 16 .8Zm0 27.5c-2.4 0-4.7-.7-6.7-2l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.4 12.4 0 1 1 16 28.3Zm6.8-9.3c-.4-.2-2.2-1.1-2.6-1.2-.3-.1-.6-.2-.8.2-.3.4-1 1.2-1.2 1.4-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8l.6-.7.4-.6c.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.5 1.5 3.7c.2.3 2.6 4 6.2 5.5.9.4 1.6.7 2.1.8.9.3 1.7.3 2.3.2.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5Z" />
     </svg>

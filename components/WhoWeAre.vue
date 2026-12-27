@@ -9,7 +9,7 @@ useReveal(root)
   <section id="about" ref="root" class="section about">
     <div class="container grid">
       <div class="media reveal">
-        <div class="frame"><img :src="whoWeAre.image" alt="VD Vanchers farmhouse" loading="lazy" /></div>
+        <div class="frame"><img :src="whoWeAre.image" alt="UrbanNest Properties farmhouse" loading="lazy" /></div>
         <div class="badge"><strong>{{ whoWeAre.badge.value }}</strong><span>{{ whoWeAre.badge.label }}</span></div>
         <img :src="whoWeAre.circle" alt="Our team with clients" class="circle" loading="lazy" />
       </div>

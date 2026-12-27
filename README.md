@@ -1,4 +1,4 @@
-# VD Vanchers — Nuxt website
+# UrbanNest Properties — Nuxt website
 
 ```bash
 npm install
@@ -13,7 +13,7 @@ Projects → Testimonials → What We Offer (+ FAQ) → Consultation form → Fo
 ## Editing content
 All text, numbers, images, projects and testimonials are in **`data/site.ts`**.
 Items marked `PLACEHOLDER` (stats, project details, testimonials) are samples — replace with real data.
-Images live in `public/images/`. Logo = VD Vanchers diamond mark (`components/BrandLogo.vue`); colours in `assets/css/main.css`.
+Images live in `public/images/`. Logo = UrbanNest Properties diamond mark (`components/BrandLogo.vue`); colours in `assets/css/main.css`.
 
 ## Consultation form → Google Sheet and/or Email
 Copy `.env.example` to `.env` and fill **one or both**:

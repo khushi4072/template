@@ -70,7 +70,7 @@ export default defineEventHandler(async (event) => {
     .join('')
 
   await transporter.sendMail({
-    from: `"VD Vanchers Website" <${cfg.smtpUser}>`,
+    from: `"UrbanNest Properties Website" <${cfg.smtpUser}>`,
     to: cfg.leadEmailTo,
     replyTo: application.email,
     subject: `New career application — ${application.name}`,

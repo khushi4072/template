@@ -2,19 +2,23 @@
 import achievers from '~/data/achievers.json'
 
 useHead({
-  title: 'Our Achievers | VD Vanchers',
-  meta: [{ name: 'description', content: 'Meet the top performers and achievers of the VD Vanchers family.' }],
+  title: 'Our Achievers | UrbanNest Properties',
+  meta: [{ name: 'description', content: 'Meet the top performers and achievers of the UrbanNest Properties family.' }],
 })
 
-const BASE = 'https://static.wixstatic.com/media'
+const DUMMY_PHOTOS = [
+  'photo-1500648767791-00dcc994a43e',
+  'photo-1494790108377-be9c29b29330',
+  'photo-1507003211169-0a1dd7228f2d',
+  'photo-1534528741775-53994a69daeb',
+]
+const srcFor = (file: string, w: number) => {
+  const index = [...file].reduce((sum, char) => sum + char.charCodeAt(0), 0) % DUMMY_PHOTOS.length
+  return `https://images.unsplash.com/${DUMMY_PHOTOS[index]}?auto=format&fit=crop&w=${w}&q=80`
+}
+const onError = () => {}
 
-/* Photo na khule to: 1) resized link  2) original link  3) tile hide */
-const stage = reactive<Record<string, number>>({})
-const srcFor = (file: string, w: number) =>
-  stage[file] ? `${BASE}/${file}` : `${BASE}/${file}/v1/fit/w_${w},h_${w},q_80/${file}`
-const onError = (file: string) => { stage[file] = (stage[file] || 0) + 1 }
-
-const photos = computed(() => achievers.filter((a) => (stage[a.file] || 0) < 2))
+const photos = computed(() => achievers)
 
 /* Banner ke peeche sliding photos (loop ke liye 2 baar) */
 const bannerPhotos = computed(() => {
@@ -87,10 +91,10 @@ onBeforeUnmount(() => {
         </nav>
 
         <div class="hero-main">
-          <p class="eyebrow">VD Vanchers Family</p>
+          <p class="eyebrow">UrbanNest Properties Family</p>
           <h1>Our <em>achievers</em></h1>
           <p class="lead">
-            The people behind every registry, mutation and possession. Moments from the VD Vanchers
+            The people behind every registry, mutation and possession. Moments from the UrbanNest Properties
             family that celebrate effort, trust and growth.
           </p>
           <ul class="chips">
@@ -122,7 +126,7 @@ onBeforeUnmount(() => {
           >
             <img
               :src="srcFor(a.file, 700)"
-              :alt="a.name || `VD Vanchers achiever ${i + 1}`"
+              :alt="a.name || `UrbanNest Properties achiever ${i + 1}`"
               :loading="i < 4 ? 'eager' : 'lazy'"
               referrerpolicy="no-referrer"
               @error="onError(a.file)"
@@ -135,7 +139,7 @@ onBeforeUnmount(() => {
 
     <section class="cta">
       <div class="container cta-inner reveal">
-        <h2>Build your career with VD Vanchers.</h2>
+        <h2>Build your career with UrbanNest Properties.</h2>
         <NuxtLink to="/contact" class="btn">Talk to our team</NuxtLink>
       </div>
     </section>
@@ -144,7 +148,7 @@ onBeforeUnmount(() => {
       <button class="lb-close" aria-label="Close" @click="close">&times;</button>
       <button class="lb-nav prev" aria-label="Previous" @click="move(-1)">&lsaquo;</button>
       <figure :key="active">
-        <img :src="srcFor(photos[active].file, 1400)" :alt="photos[active].name || 'VD Vanchers achiever'" referrerpolicy="no-referrer" @error="onError(photos[active].file)" />
+        <img :src="srcFor(photos[active].file, 1400)" :alt="photos[active].name || 'UrbanNest Properties achiever'" referrerpolicy="no-referrer" @error="onError(photos[active].file)" />
         <figcaption>{{ active + 1 }} / {{ photos.length }}</figcaption>
       </figure>
       <button class="lb-nav next" aria-label="Next" @click="move(1)">&rsaquo;</button>

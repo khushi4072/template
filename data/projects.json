@@ -1,18 +1,18 @@
 [
     {
-        "slug": "vd-residency",
-        "name": "VD Residency",
-        "tagline": "Near Noida International Airport",
+        "slug": "greenview-residences",
+        "name": "Greenview Residences",
+        "tagline": "Near Greenfield City International Airport",
         "status": "Delivered",
         "type": "Residential Plots",
-        "city": "Noida",
-        "location": "Near Noida International Airport (Jewar), Noida",
+        "city": "Greenfield City",
+        "location": "Near Greenfield City International Airport (North Gate), Greenfield City",
         "price": "Price on request",
-        "image": "/images/IMG_0112-scaled.jpg",
-        "cardImage": "/images/IMG_0112-scaled.jpg",
-        "shortSummary": "A township near the upcoming international airport, with easy access to the Yamuna Expressway.",
+        "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        "cardImage": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        "shortSummary": "A township near the upcoming international airport, with easy access to the Central Corridor.",
         "overview": [
-            "Located in the fast-growing city of Noida, VD Residency combines the convenience of city living with the calm of a suburban community. Major highways are within easy reach.",
+            "Located in the fast-growing city of Greenfield City, Greenview Residences combines the convenience of city living with the calm of a suburban community. Major highways are within easy reach.",
             "The township offers a range of residential options, each thoughtfully designed with modern finishes and quality materials.",
             "Community amenities such as a clubhouse, swimming pool, fitness center and playgrounds give residents plenty of room to relax and meet."
         ],
@@ -23,7 +23,7 @@
             },
             {
                 "label": "Location",
-                "value": "Near Jewar Airport"
+                "value": "Near North Gate Airport"
             },
             {
                 "label": "Status",
@@ -31,24 +31,24 @@
             },
             {
                 "label": "Developer",
-                "value": "VD Vanchers"
+                "value": "UrbanNest Properties"
             }
         ],
         "highlights": [
             {
-                "name": "Jewar Airport",
+                "name": "North Gate Airport",
                 "minutes": 10
             },
             {
-                "name": "Yamuna Expressway",
+                "name": "Central Corridor",
                 "minutes": 5
             },
             {
-                "name": "F1 Racing Track",
+                "name": "Racing Track",
                 "minutes": 15
             },
             {
-                "name": "Noida Film City",
+                "name": "Greenfield City Studio District",
                 "minutes": 15
             }
         ],
@@ -60,45 +60,45 @@
         ],
         "video": {
             "src": "",
-            "poster": "https://static.wixstatic.com/media/94a185_bf489407c84f4c168e013e1c0ba61139f000.jpg",
-            "title": "VD Residency project film"
+            "poster": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+            "title": "Greenview Residences project film"
         },
         "gallery": [
             {
-                "src": "/images/IMG_0112-scaled.jpg",
+                "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Project banner"
             },
             {
-                "src": "https://static.wixstatic.com/media/94a185_bf489407c84f4c168e013e1c0ba61139f000.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Site view"
             }
         ],
         "documents": [
             {
                 "label": "Site layout",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_4826bca45c484ec8b20ea234a3ca4ed1.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_4826bca45c484ec8b20ea234a3ca4ed1.pdf"
             },
             {
                 "label": "Price model",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_ff2653944e05452cbb2a7fc127197cd3.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_ff2653944e05452cbb2a7fc127197cd3.pdf"
             }
         ],
-        "mapImage": "https://static.wixstatic.com/media/a3c153_7de4e8c9cde646e9948c3fe36a44dfe3~mv2.jpg"
+        "mapImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
     },
     {
-        "slug": "the-royal-farmhouse",
-        "name": "The Royal Farmhouse",
-        "tagline": "Chhata, Vrindavan",
+        "slug": "lakeview-retreat",
+        "name": "Lakeview Retreat",
+        "tagline": "Lakeside, Lakeview Town",
         "status": "Ongoing",
         "type": "Farmhouse Community",
-        "city": "Vrindavan",
-        "location": "Chhata, Mathura, Vrindavan",
+        "city": "Lakeview Town",
+        "location": "Lakeside, Heritage Town, Lakeview Town",
         "price": "Price on request",
-        "image": "/images/IMG_9984-scaled-e1754563184490.jpg",
-        "cardImage": "/images/IMG_9984-scaled-e1754563184490.jpg",
-        "shortSummary": "A farmhouse community near Vrindavan with a clubhouse, pool, cricket ground, horse riding and a proposed helipad.",
+        "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        "cardImage": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        "shortSummary": "A farmhouse community near Lakeview Town with a clubhouse, pool, cricket ground, horse riding and a proposed helipad.",
         "overview": [
-            "Located in the fast-developing city of Vrindavan, The Royal Farmhouse offers the convenience of the city with the serenity of a suburban community. Highway access is excellent.",
+            "Located in the fast-developing city of Lakeview Town, Lakeview Retreat offers the convenience of the city with the serenity of a suburban community. Highway access is excellent.",
             "Each home is thoughtfully designed and crafted with modern finishes and quality materials.",
             "Beyond the homes, the community offers clubhouse, swimming pool, fitness, play and sports facilities for recreation and socialising."
         ],
@@ -109,7 +109,7 @@
             },
             {
                 "label": "Location",
-                "value": "Chhata, Vrindavan"
+                "value": "Lakeside, Lakeview Town"
             },
             {
                 "label": "Status",
@@ -117,32 +117,32 @@
             },
             {
                 "label": "Developer",
-                "value": "VD Vanchers"
+                "value": "UrbanNest Properties"
             }
         ],
         "highlights": [
             {
-                "name": "Sanskriti University",
+                "name": "Demo University",
                 "minutes": 10
             },
             {
-                "name": "KD Medical College",
+                "name": "Sample Medical College",
                 "minutes": 12
             },
             {
-                "name": "Prem Mandir",
+                "name": "Central Temple",
                 "minutes": 30
             },
             {
-                "name": "Banke Bihari Mandir",
+                "name": "Lakeview Temple",
                 "minutes": 40
             },
             {
-                "name": "Yamuna Expressway",
+                "name": "Central Corridor",
                 "minutes": 15
             },
             {
-                "name": "Jewar International Airport",
+                "name": "North Gate International Airport",
                 "minutes": 40
             }
         ],
@@ -160,61 +160,61 @@
         ],
         "video": {
             "src": "",
-            "poster": "https://static.wixstatic.com/media/bdad78_6de1412d31ce400e9dd476900499c1dcf000.jpg",
-            "title": "The Royal Farmhouse project film"
+            "poster": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+            "title": "Lakeview Retreat project film"
         },
         "gallery": [
             {
-                "src": "/images/IMG_9984-scaled-e1754563184490.jpg",
+                "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Project view"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_faa8c295730d4926b5005d6ee06fb8d8~mv2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Club house"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_de24d81d441348f7b0ac0f1022e8d1c3~mv2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Gym"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_3a676a15279e48cdb676caffe5fb9fd4~mv2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Helipad (proposed)"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_45acaa0bdd02402eb802449795e03986~mv2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Amenities"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_e5e739d52f2d4a6eb284ed16d0c93145~mv2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Site view"
             }
         ],
         "documents": [
             {
                 "label": "Site layout",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_b7609682b33f47929b6203a1a7a3b2ad.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_b7609682b33f47929b6203a1a7a3b2ad.pdf"
             },
             {
                 "label": "Price model",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_a6a2f191e398440cb6432bb29a554f4f.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_a6a2f191e398440cb6432bb29a554f4f.pdf"
             }
         ],
-        "mapImage": "https://static.wixstatic.com/media/a3c153_7de4e8c9cde646e9948c3fe36a44dfe3~mv2.jpg"
+        "mapImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
     },
     {
-        "slug": "haripriya-enclave-vrindavan",
-        "name": "Haripriya Enclave",
-        "tagline": "Vrindavan",
+        "slug": "hillcrest-enclave",
+        "name": "Hillcrest Enclave",
+        "tagline": "Lakeview Town",
         "status": "Delivered",
         "type": "Residential Plots",
-        "city": "Vrindavan",
-        "location": "Vrindavan",
+        "city": "Lakeview Town",
+        "location": "Lakeview Town",
         "price": "Price on request",
-        "image": "https://static.wixstatic.com/media/bdad78_912cbc48f01f4fb9b493fd9b3d3e17e5~mv2.jpg",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
         "cardImage": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1400&q=85",
-        "shortSummary": "A delivered residential project in Vrindavan.",
+        "shortSummary": "A delivered residential project in Lakeview Town.",
         "overview": [
-            "Haripriya Enclave in Vrindavan has been delivered by VD Vanchers.",
+            "Hillcrest Enclave in Lakeview Town has been delivered by UrbanNest Properties.",
             "The project offers the convenience of city living with the calm of a suburban community, with each home designed with modern finishes and quality materials."
         ],
         "facts": [
@@ -224,7 +224,7 @@
             },
             {
                 "label": "Location",
-                "value": "Vrindavan"
+                "value": "Lakeview Town"
             },
             {
                 "label": "Status",
@@ -232,50 +232,50 @@
             },
             {
                 "label": "Developer",
-                "value": "VD Vanchers"
+                "value": "UrbanNest Properties"
             }
         ],
         "highlights": [],
         "amenities": [],
         "video": {
             "src": "",
-            "poster": "https://static.wixstatic.com/media/bdad78_a8089197c25b45378ff8c6a284d1bd8df000.jpg",
-            "title": "Haripriya Enclave project film"
+            "poster": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+            "title": "Hillcrest Enclave project film"
         },
         "gallery": [
             {
-                "src": "https://static.wixstatic.com/media/bdad78_912cbc48f01f4fb9b493fd9b3d3e17e5~mv2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Project view"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_a8089197c25b45378ff8c6a284d1bd8df000.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Site view"
             }
         ],
         "documents": [
             {
                 "label": "Price model",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_6f4e03c0ffec4ff1a5d263041abcc117.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_6f4e03c0ffec4ff1a5d263041abcc117.pdf"
             }
         ],
-        "mapImage": "https://static.wixstatic.com/media/a3c153_7de4e8c9cde646e9948c3fe36a44dfe3~mv2.jpg"
+        "mapImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
     },
     {
-        "slug": "the-highway-farms",
-        "name": "The Highway Farms",
-        "tagline": "Yamuna Expressway corridor",
+        "slug": "sunrise-farms",
+        "name": "Sunrise Farms",
+        "tagline": "Central Corridor corridor",
         "status": "Ongoing",
         "type": "Farmhouse Community",
-        "city": "Yamuna Expressway",
-        "location": "Yamuna Expressway, Noida",
+        "city": "Central Corridor",
+        "location": "Central Corridor, Greenfield City",
         "price": "Price on request",
-        "image": "/images/IMG_9996-scaled.jpg",
-        "cardImage": "/images/IMG_9996-scaled.jpg",
-        "shortSummary": "Farmhouses minutes from Galgotias University, Sports City and the Yamuna Expressway.",
+        "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        "cardImage": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
+        "shortSummary": "Farmhouses minutes from Demo University, Sports District and the Central Corridor.",
         "overview": [
-            "Located in the growing Noida region, The Highway Farms combines city convenience with the calm of a suburban community, with easy access to major highways.",
+            "Located in the growing Greenfield City region, Sunrise Farms combines city convenience with the calm of a suburban community, with easy access to major highways.",
             "Each home is thoughtfully designed with modern finishes and quality materials.",
-            "Sports City, the international cricket stadium and the Buddha Circuit are all about five minutes away."
+            "Sports District, the international cricket stadium and the Buddha Circuit are all about five minutes away."
         ],
         "facts": [
             {
@@ -284,7 +284,7 @@
             },
             {
                 "label": "Location",
-                "value": "Yamuna Expressway"
+                "value": "Central Corridor"
             },
             {
                 "label": "Status",
@@ -292,81 +292,81 @@
             },
             {
                 "label": "Developer",
-                "value": "VD Vanchers"
+                "value": "UrbanNest Properties"
             }
         ],
         "highlights": [
             {
-                "name": "Galgotias University",
+                "name": "Demo University",
                 "minutes": 5
             },
             {
-                "name": "Sports City",
+                "name": "Sports District",
                 "minutes": 5
             },
             {
-                "name": "International Cricket Stadium",
+                "name": "Community Stadium",
                 "minutes": 5
             },
             {
-                "name": "International Buddha Circuit",
+                "name": "Racing Circuit",
                 "minutes": 5
             },
             {
-                "name": "Yamuna Expressway",
+                "name": "Central Corridor",
                 "minutes": 5
             },
             {
-                "name": "Noida International Airport",
+                "name": "Greenfield City International Airport",
                 "minutes": 15
             },
             {
-                "name": "IT Hub",
+                "name": "Tech District",
                 "minutes": 7
             },
             {
-                "name": "Film City",
+                "name": "Studio District",
                 "minutes": 10
             }
         ],
         "amenities": [],
         "video": {
             "src": "",
-            "poster": "https://static.wixstatic.com/media/bdad78_9f4d35b742114e628b08411dc2485abff000.jpg",
-            "title": "The Highway Farms project film"
+            "poster": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+            "title": "Sunrise Farms project film"
         },
         "gallery": [
             {
-                "src": "/images/IMG_9996-scaled.jpg",
+                "src": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Project view"
             },
             {
-                "src": "https://static.wixstatic.com/media/bdad78_9f4d35b742114e628b08411dc2485abff000.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Site view"
             }
         ],
         "documents": [
             {
                 "label": "Price model",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_4aa97aee1e984b8291b0f2d67c81d21c.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_4aa97aee1e984b8291b0f2d67c81d21c.pdf"
             },
             {
                 "label": "Brochure",
-                "url": "https://www.vanchers.com/_files/ugd/bdad78_afb0a5ce34464c8bb4bb43a64305051a.pdf"
+                "url": "https://www.urbannest.example/_files/ugd/bdad78_afb0a5ce34464c8bb4bb43a64305051a.pdf"
             }
         ],
-        "mapImage": "https://static.wixstatic.com/media/a3c153_7de4e8c9cde646e9948c3fe36a44dfe3~mv2.jpg"
+        "mapImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
     },
     {
-        "slug": "nature-valley-dehradun",
-        "name": "Nature Valley",
-        "tagline": "Dehradun hills",
+        "slug": "verdant-valley",
+        "name": "Verdant Valley",
+        "tagline": "Hillcrest hills",
         "status": "Delivered",
         "type": "Hill Villas",
-        "city": "Dehradun",
-        "location": "Dehradun, Uttarakhand",
+        "city": "Hillcrest",
+        "location": "Hillcrest, Demo State",
         "price": "Price on request",
-        "image": "https://static.wixstatic.com/media/84770f_0018c709d8b74dfa93fd0cd11e139b8c~mv2_d_5760_3840_s_4_2.jpg",
+        "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
         "cardImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
         "shortSummary": "A delivered hill retreat with open views, privacy and fresh air, a short drive from the city.",
         "overview": [
@@ -381,7 +381,7 @@
             },
             {
                 "label": "Location",
-                "value": "Dehradun"
+                "value": "Hillcrest"
             },
             {
                 "label": "Status",
@@ -389,31 +389,31 @@
             },
             {
                 "label": "Developer",
-                "value": "VD Vanchers"
+                "value": "UrbanNest Properties"
             }
         ],
         "highlights": [],
         "amenities": [],
         "video": {
             "src": "",
-            "poster": "https://static.wixstatic.com/media/11062b_a692cf446a3443dea4e4ce1df66ecd0ff000.jpg",
-            "title": "Nature Valley project film"
+            "poster": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+            "title": "Verdant Valley project film"
         },
         "gallery": [
             {
-                "src": "https://static.wixstatic.com/media/84770f_0018c709d8b74dfa93fd0cd11e139b8c~mv2_d_5760_3840_s_4_2.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Valley view"
             },
             {
-                "src": "https://static.wixstatic.com/media/11062b_3d468966dd034f70815d9a2233456f1a~mv2.jpeg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Villa"
             },
             {
-                "src": "https://static.wixstatic.com/media/11062b_a692cf446a3443dea4e4ce1df66ecd0ff000.jpg",
+                "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
                 "caption": "Site view"
             }
         ],
         "documents": [],
-        "mapImage": "https://static.wixstatic.com/media/a3c153_7de4e8c9cde646e9948c3fe36a44dfe3~mv2.jpg"
+        "mapImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80"
     }
 ]

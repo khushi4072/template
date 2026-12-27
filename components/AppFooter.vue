@@ -34,7 +34,7 @@ const year = new Date().getFullYear()
     </div>
     <div class="bottom">
       <div class="container">
-        <p>© {{ year }}, All rights reserved. VD Vanchers</p>
+        <p>© {{ year }}, All rights reserved. UrbanNest Properties</p>
         <p class="design-credit">Designed by <a href="https://www.thedigitaltraits.com/" target="_blank" rel="noopener noreferrer">The Digital Traits</a></p>
       </div>
     </div>

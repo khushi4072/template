@@ -3,8 +3,8 @@ import { ref } from 'vue'
 import { contact } from '~/data/site'
 
 useHead({
-  title: 'Career | VD Vanchers',
-  meta: [{ name: 'description', content: 'Explore career opportunities at VD Vanchers and submit your CV.' }],
+  title: 'Career | UrbanNest Properties',
+  meta: [{ name: 'description', content: 'Explore career opportunities at UrbanNest Properties and submit your CV.' }],
 })
 
 const form = ref({
@@ -54,9 +54,9 @@ const submit = async () => {
     <section class="career-hero">
       <div class="hero-grid" aria-hidden="true"></div>
       <div class="container hero-content">
-        <span class="kicker">CAREERS AT VD VANCHERS</span>
+        <span class="kicker">CAREERS AT URBANNEST PROPERTIES</span>
         <h1>Build a meaningful <em>career with us.</em></h1>
-        <p>Join a team that values professionalism, growth and long-term relationships. Share your details and CV to start your journey with VD Vanchers.</p>
+        <p>Join a team that values professionalism, growth and long-term relationships. Share your details and CV to start your journey with UrbanNest Properties.</p>
       </div>
     </section>
 

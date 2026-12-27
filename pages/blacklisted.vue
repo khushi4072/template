@@ -3,43 +3,51 @@ import { contact } from '~/data/site'
 
 const blacklistedPartners = [
   {
-    name: 'Mehmood Hassan',
+    name: 'Sample Partner 01',
     role: '',
     code: '',
     terminated: '20 August 2025',
     file: 'bdad78_75ed11045c3d4398ada0f703aa043731~mv2.jpeg',
   },
   {
-    name: 'Gaurav Negi',
+    name: 'Sample Partner 02',
     role: '',
     code: '',
     terminated: '20 August 2025',
     file: 'bdad78_8b097b64b4d546b9915c140885f30268~mv2.jpeg',
   },
   {
-    name: 'Ashish Chaudhary',
+    name: 'Sample Partner 03',
     role: 'General Manager',
-    code: 'VD/10173',
+    code: 'UN/10173',
     terminated: '13 September 2026',
     file: 'bdad78_51ebb3ab3d7548e8a6bb16d08198a282~mv2.jpeg',
   },
   {
-    name: 'Rashmi Kumari',
+    name: 'Sample Partner 04',
     role: 'General Manager',
-    code: 'VD/10174',
+    code: 'UN/10174',
     terminated: '13 September 2026',
     file: 'bdad78_981e7d01e6aa47d38c222043ebacc348~mv2.jpeg',
   },
 ]
 
-const partnerPhoto = (file: string) =>
-  `https://static.wixstatic.com/media/${file}/v1/fit/w_900,h_1100,q_85/${file}`
+const partnerPhoto = (file: string) => {
+  const index = [...file].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 4
+  const photos = [
+    'photo-1500648767791-00dcc994a43e',
+    'photo-1494790108377-be9c29b29330',
+    'photo-1507003211169-0a1dd7228f2d',
+    'photo-1534528741775-53994a69daeb',
+  ]
+  return `https://images.unsplash.com/${photos[index]}?auto=format&fit=crop&w=900&q=80`
+}
 
 useHead({
-  title: 'Blacklisted & Unauthorised Representatives | VD Vanchers',
+  title: 'Blacklisted & Unauthorised Representatives | UrbanNest Properties',
   meta: [{
     name: 'description',
-    content: 'Important notice: verify that property representatives and payment instructions are authorised by VD Vanchers before making commitments.',
+    content: 'Important notice: verify that property representatives and payment instructions are authorised by UrbanNest Properties before making commitments.',
   }],
 })
 </script>
@@ -51,7 +59,7 @@ useHead({
         <nav class="breadcrumbs" aria-label="Breadcrumb"><NuxtLink to="/">Home</NuxtLink><span>/</span><span>Blacklisted</span></nav>
         <span class="eyebrow"><i /> Important customer notice</span>
         <h1>Blacklisted<br /><em>Channel Partners.</em></h1>
-        <p>Stay alert and confirm a representative’s identity and authority with VD Vanchers before sharing documents, making payments, or relying on any property commitment.</p>
+        <p>Stay alert and confirm a representative’s identity and authority with UrbanNest Properties before sharing documents, making payments, or relying on any property commitment.</p>
       </div>
     </section>
 
@@ -61,17 +69,17 @@ useHead({
         <article class="notice-copy">
           <span class="label">Official advisory</span>
           <h2>Verify before you proceed.</h2>
-          <p>VD Vanchers advises customers not to engage with anyone claiming to represent the group unless their authorisation has been confirmed through our official contact details.</p>
+          <p>UrbanNest Properties advises customers not to engage with anyone claiming to represent the group unless their authorisation has been confirmed through our official contact details.</p>
           <p>Do not rely on verbal assurances or transfer funds to personal accounts. Confirm the project, payment instructions, and any written commitment directly with our team before taking action.</p>
           <div class="callout">
             <strong>Check before engaging</strong>
-            <span>The records below show the details and termination dates supplied for these former channel partners. Please verify any representative's current authorisation directly with VD Vanchers.</span>
+            <span>The records below show the details and termination dates supplied for these former channel partners. Please verify any representative's current authorisation directly with UrbanNest Properties.</span>
           </div>
           <div class="official-links">
             <a :href="`tel:${contact.phoneHref}`"><span>Call our team</span><strong>{{ contact.phone }}</strong></a>
             <a :href="`mailto:${contact.email}`"><span>Email us</span><strong>{{ contact.email }}</strong></a>
           </div>
-          <NuxtLink to="/contact" class="contact-button">Contact VD Vanchers <span aria-hidden="true">↗</span></NuxtLink>
+          <NuxtLink to="/contact" class="contact-button">Contact UrbanNest Properties <span aria-hidden="true">↗</span></NuxtLink>
         </article>
       </div>
     </section>
@@ -81,7 +89,7 @@ useHead({
         <header class="partner-heading">
           <span class="label">Channel partner notice</span>
           <h2>Former channel partners</h2>
-          <p>These individuals are no longer authorised to represent VD Vanchers from the dates shown.</p>
+          <p>These individuals are no longer authorised to represent UrbanNest Properties from the dates shown.</p>
         </header>
         <div class="partner-grid">
           <article v-for="partner in blacklistedPartners" :key="partner.code || partner.name" class="partner-card">

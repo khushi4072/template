@@ -4,10 +4,10 @@ import projectsData from '~/data/projects.json'
 const projects = projectsData
 
 useHead({
-  title: 'Projects | VD Vanchers — Premium Farmhouse Living',
+  title: 'Projects | UrbanNest Properties — Premium Farmhouse Living',
   meta: [{
     name: 'description',
-    content: 'Browse premium residential plots, farmhouse communities, and investment-focused real estate projects by VD Vanchers.',
+    content: 'Browse premium residential plots, farmhouse communities, and investment-focused real estate projects by UrbanNest Properties.',
   }],
 })
 
@@ -17,9 +17,9 @@ const getProjectLocation = (project: (typeof projects)[number]) => {
   const projectCity = project.city.trim().toLowerCase()
 
   // Match the project name flexibly so minor naming differences do not break filtering.
-  if (projectName.includes('highway') && projectName.includes('farm')) return 'Noida'
-  if (projectName.includes('royal') && projectName.includes('farm')) return 'Chhata'
-  if (projectCity.includes('yamuna expressway')) return 'Tappal'
+  if (projectName.includes('sunrise') && projectName.includes('farm')) return 'Greenfield City'
+  if (projectName.includes('lakeview') && projectName.includes('retreat')) return 'Lakeside'
+  if (projectCity.includes('central corridor')) return 'Riverfront'
 
   return project.city
 }
@@ -27,9 +27,9 @@ const getProjectLocation = (project: (typeof projects)[number]) => {
 // Keep all requested locations available in the filters even if project data changes.
 const cities = [...new Set([
   ...projects.map(getProjectLocation),
-  'Chhata',
-  'Noida',
-  'Tappal',
+  'Lakeside',
+  'Greenfield City',
+  'Riverfront',
 ])]
 const categoryTabs = ['All', ...cities]
 const activeTab = ref('All')
@@ -62,8 +62,8 @@ const countFor = (tab: string) =>
         <div class="hero-copy">
           <h1>Land and Farmhouses Worth Coming Home To.</h1>
           <p>
-            Residential plots and farmhouse communities across Noida, Vrindavan, Dehradun and
-            Tappal, chosen for lifestyle and long-term value.
+            Residential plots and farmhouse communities across Greenfield City, Lakeview Town, Hillcrest and
+            Riverfront, chosen for lifestyle and long-term value.
           </p>
         </div>
 

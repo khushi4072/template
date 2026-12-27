@@ -1,12 +1,17 @@
 <script setup lang="ts">
 useHead({
-  title: 'Gallery | VD Vanchers',
-  meta: [{ name: 'description', content: 'Moments from the VD Vanchers family: awards, events, celebrations and team trips.' }],
+  title: 'Gallery | UrbanNest Properties',
+  meta: [{ name: 'description', content: 'Moments from the UrbanNest Properties family: awards, events, celebrations and team trips.' }],
 })
 
 type Shot = { src: string; w: number; h: number; cat: string; caption: string; alt: string }
 
-const BASE = '/images/gallery'
+const DUMMY_IMAGES = [
+  'photo-1600585154340-be6161a56a0c',
+  'photo-1512917774080-9991f1c4c750',
+  'photo-1600607687920-4e2a09cf159d',
+  'photo-1600596542815-ffad4c1539a9',
+]
 const shots: Shot[] = [
   { src: '01', w: 1280, h: 853, cat: 'Awards', caption: 'Award presentation at a team event', alt: 'Two colleagues holding a star-shaped award trophy' },
   { src: '10', w: 1200, h: 1600, cat: 'Celebrations', caption: 'Birthday celebration at the office', alt: 'Team members smiling around a colleague covered in cake' },
@@ -47,7 +52,10 @@ const cats = ['All', 'Awards', 'Events', 'Celebrations', 'Trips']
 const current = ref('All')
 const list = computed(() => current.value === 'All' ? shots : shots.filter((shot) => shot.cat === current.value))
 const countFor = (category: string) => category === 'All' ? shots.length : shots.filter((shot) => shot.cat === category).length
-const url = (shot: Shot) => `${BASE}/gallery-${shot.src}.jpg`
+const url = (shot: Shot) => {
+  const index = Number.parseInt(shot.src, 10) % DUMMY_IMAGES.length
+  return `https://images.unsplash.com/${DUMMY_IMAGES[index]}?auto=format&fit=crop&w=1600&q=80`
+}
 
 const active = ref<number | null>(null)
 const closeBtn = ref<HTMLButtonElement | null>(null)
@@ -88,7 +96,7 @@ onBeforeUnmount(() => {
       <div class="container g-hero-inner">
         <nav class="crumbs" aria-label="Breadcrumb"><NuxtLink to="/">Home</NuxtLink><span>/</span><span class="current">Gallery</span></nav>
         <div class="g-hero-grid">
-          <h1>Life at<br />VD Vanchers</h1>
+          <h1>Life at<br />UrbanNest Properties</h1>
           <p>Awards, events, celebrations and team trips. A look at the people and the moments behind the work.</p>
         </div>
       </div>

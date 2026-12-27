@@ -37,7 +37,7 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
         <div>
           <span class="kicker">Verified Property Inventory</span>
           <h2 class="h2">Featured Real Estate Projects</h2>
-          <p>Browse verified farmhouses, farm plots and residential plot developments across Noida, the Yamuna Expressway, Vrindavan and Dehradun.</p>
+          <p>Browse verified farmhouses, farm plots and residential plot developments across Greenfield City, the Central Corridor, Lakeview Town and Hillcrest.</p>
         </div>
         <div class="head-actions">
           <NuxtLink to="/projects" class="view-all">View All Properties <span>→</span></NuxtLink>
@@ -68,7 +68,7 @@ onBeforeUnmount(() => window.removeEventListener('resize', update))
             <span class="status">{{ p.status }}</span>
           </div>
           <div class="body">
-            <div class="meta"><span>{{ p.type }}</span><span class="dev">VD Vanchers</span></div>
+            <div class="meta"><span>{{ p.type }}</span><span class="dev">UrbanNest Properties</span></div>
             <h3>{{ p.name }}</h3>
             <p class="loc">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
