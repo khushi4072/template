@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-27T13:35:55.187Z",
+  "preset": "netlify",
+  "framework": {
+    "name": "nuxt",
+    "version": "3.21.11"
+  },
+  "versions": {
+    "nitro": "2.13.5"
+  },
+  "commands": {},
+  "config": {}
+}
